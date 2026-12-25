@@ -111,7 +111,7 @@
 				<height>90</height>
 				<align>right</align>
 				<font>font40_bold</font>
-				<label>$LOCALIZE[32053]</label>
+				<label>$LOCALIZE[31653]</label>
 				<textcolor>grey</textcolor>
 				<shadowcolor>black</shadowcolor>
 			</control>
@@ -124,7 +124,7 @@
 				<height>90</height>
 				<align>left</align>
 				<font>font40_bold</font>
-				<label>$LOCALIZE[32054]</label>
+				<label>$LOCALIZE[31654]</label>
 				<textcolor>grey</textcolor>
 				<shadowcolor>black</shadowcolor>
 			</control>

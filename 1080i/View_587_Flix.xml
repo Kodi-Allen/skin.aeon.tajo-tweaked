@@ -347,7 +347,7 @@
 				<font>font14_bold</font>
 				<textcolor>white</textcolor>
 				<shadowcolor>black</shadowcolor>
-				<label>$LOCALIZE[32125]</label>
+				<label>$LOCALIZE[31725]</label>
 			</control>
 			<control type="group">
 				<animation effect="slide" start="0,0" end="-810,0" time="0" condition="Container.Content(tvshows) | Container.Content(seasons)">Conditional</animation>

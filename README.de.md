@@ -2,7 +2,7 @@
 
 **Aeon Tajo Tweaked** bringt das klassische **horizontale Home-Menü von Aeon Tajo im Leia-Stil** und seine markante, fette Typografie auf **Kodi 21 (Omega)**. Der eigenständig installierbare Community-Fork von [Aeon Tajo](https://github.com/manfeed/skin.aeon.tajo) verbindet das vertraute Leia-Layout mit dem gepflegten Omega-Quellstand.
 
-[Über das Kodi Allen Repository installieren](https://github.com/Kodi-Allen/kodi-repo#installation) · [Version 1.0.1 herunterladen](https://github.com/Kodi-Allen/skin.aeon.tajo-tweaked/releases/download/v1.0.1/skin.aeon.tajo.tweaked-1.0.1.zip) · [English README](README.md) · [Fehler melden](https://github.com/Kodi-Allen/skin.aeon.tajo-tweaked/issues)
+[Über das Kodi Allen Repository installieren](https://github.com/Kodi-Allen/kodi-repo#installation) · [Version 1.0.2 herunterladen](https://github.com/Kodi-Allen/skin.aeon.tajo-tweaked/releases/download/v1.0.2/skin.aeon.tajo.tweaked-1.0.2.zip) · [English README](README.md) · [Fehler melden](https://github.com/Kodi-Allen/skin.aeon.tajo-tweaked/issues)
 
 ![Aeon Tajo Tweaked mit klassischem horizontalem Leia-Home-Menü unter Kodi 21 Omega](docs/screenshots/aeon-tajo-tweaked-kodi-21-leia-home-menu-tv-shows.jpg)
 
@@ -39,7 +39,7 @@ Die Screenshots wurden direkt auf dem gepflegten Vero 4K+ mit Kodi 21.1 aufgenom
 
 | Versionsreihe | Add-on-ID | Version | Kompatibilität |
 | --- | --- | --- | --- |
-| Aeon Tajo Tweaked | `skin.aeon.tajo.tweaked` | 1.0.1 | Kodi 21 Omega; mit Kodi 21.1 getestet. |
+| Aeon Tajo Tweaked | `skin.aeon.tajo.tweaked` | 1.0.2 | Kodi 21 Omega, mit Kodi 21.1 getestet. Skin-Texte werden auch unter Kodi 22 Piers aufgelöst; dort noch nicht vollständig getestet. |
 | Ursprüngliche Aeon-Tajo-Basis | `skin.aeon.tajo` | 7.7.2 | Omega-Basis beim Erstellen des Forks. |
 
 Aeon Tajo Tweaked besitzt eine eigene `1.x`-Versionsreihe. Version 1.0.1 enthält die aktiv gepflegte Arbeit am Leia-Home-Menü und den klassischen Schriften. Der historische Branch `kodi22-leia-gui` war eine Integrationsquelle und ist weder ein eigenes Kodi-22-Release noch eine Kompatibilitätszusage.
@@ -52,7 +52,7 @@ Aeon Tajo Tweaked besitzt eine eigene `1.x`-Versionsreihe. Version 1.0.1 enthäl
 4. **Aus Repository installieren → Kodi Allen Repository → Look and feel → Skin → Aeon Tajo Tweaked** öffnen.
 5. **Installieren** wählen und anschließend zum Skin wechseln.
 
-Alternativ kann [`skin.aeon.tajo.tweaked-1.0.1.zip`](https://github.com/Kodi-Allen/skin.aeon.tajo-tweaked/releases/download/v1.0.1/skin.aeon.tajo.tweaked-1.0.1.zip) direkt installiert werden. Das über **Code → Download ZIP** erzeugte GitHub-Archiv ist kein installierbares Kodi-Add-on-Paket.
+Alternativ kann [`skin.aeon.tajo.tweaked-1.0.2.zip`](https://github.com/Kodi-Allen/skin.aeon.tajo-tweaked/releases/download/v1.0.2/skin.aeon.tajo.tweaked-1.0.2.zip) direkt installiert werden. Das über **Code → Download ZIP** erzeugte GitHub-Archiv ist kein installierbares Kodi-Add-on-Paket.
 
 ## Wechsel vom originalen Aeon Tajo
 

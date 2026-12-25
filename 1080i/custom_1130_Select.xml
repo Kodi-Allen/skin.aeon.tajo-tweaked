@@ -100,14 +100,14 @@
 						<visible>!String.IsEmpty(Window(movieinformation).Property(ActorName)) | !String.IsEmpty(Window(movieinformation).Property(CrewID))</visible>
 					</item>
 					<item>
-						<label>$LOCALIZE[32071]</label>
+						<label>$LOCALIZE[31671]</label>
 						<onclick>Dialog.Close(1130)</onclick>
 						<onclick>ClearProperty(ActorID,movieinformation)</onclick>
 						<onclick>RunScript(script.wikipedia,wikipedia=$ESCINFO[Window(movieinformation).Property(ActorName)]$VAR[Wiki_act],language=$INFO[skin.string(Wiki_lang)])</onclick>
 						<visible>System.HasAddon(script.wikipedia) + [!String.IsEmpty(Window(movieinformation).Property(ActorName)) | !String.IsEmpty(Window(movieinformation).Property(CrewID))]</visible>
 					</item>
 					<item>
-						<label>$LOCALIZE[32071]</label>
+						<label>$LOCALIZE[31671]</label>
 						<onclick>Dialog.Close(1130)</onclick>
 						<onclick>ClearProperty(DirectorID,movieinformation)</onclick>
 						<onclick>RunScript(script.wikipedia,wikipedia=$ESCINFO[Window(movieinformation).Property(ActorName)]$VAR[Wiki_dir],language=$INFO[skin.string(Wiki_lang)])</onclick>

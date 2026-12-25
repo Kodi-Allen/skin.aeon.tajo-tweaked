@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2 – 2026-12-25
+
+- Fixed missing skin texts on Kodi 22 (Piers). Kodi 22 only resolves skin strings with IDs 31000–31999, so the 133 strings from 32000 to 32132 were moved to 31600–31732. Kodi 21 behaviour is unchanged.
+- Replaced one text that Kodi 22 no longer provides.
+
 ## 1.0.1 – 2026-10-18
 
 - Restored the classic Aeon Tajo Leia-style horizontal home menu on Kodi 21 Omega.

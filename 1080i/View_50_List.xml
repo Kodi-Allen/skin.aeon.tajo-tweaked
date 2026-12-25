@@ -1565,7 +1565,7 @@
 					<font>font14_bold</font>
 					<textcolor>white</textcolor>
 					<shadowcolor>black</shadowcolor>
-					<label>$LOCALIZE[32126]</label>
+					<label>$LOCALIZE[31726]</label>
 				</control>
 			</control>
 			<control type="group">

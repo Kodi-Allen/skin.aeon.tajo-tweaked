@@ -384,7 +384,7 @@
 					<visible>Window.IsActive(pictures)</visible>
 				</item>
 				<item>
-					<label>$LOCALIZE[32046]</label>
+					<label>$LOCALIZE[31646]</label>
 					<onclick>Container.SetViewMode(582)</onclick>
 					<onclick>Dialog.Close(1129)</onclick>
 					<visible>Window.IsActive(pictures)</visible>

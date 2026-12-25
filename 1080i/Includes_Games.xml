@@ -750,7 +750,7 @@
 							<height>20</height>
 							<font>font16</font>
 							<shadowcolor>black</shadowcolor>
-							<label>$LOCALIZE[35255]</label>
+							<label>$LOCALIZE[31733]</label>
 							<align>center</align>
 						</control>
 						<control type="label" id="10823">

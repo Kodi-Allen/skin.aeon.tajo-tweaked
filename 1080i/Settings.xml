@@ -369,7 +369,7 @@
 					</item>
 					<item>
 						<label>$LOCALIZE[15016]</label>
-						<property name="description">32075</property>
+						<property name="description">31675</property>
 						<property name="numby">Games</property>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">ActivateWindow(GameSettings)</onclick>
 						<icon/>

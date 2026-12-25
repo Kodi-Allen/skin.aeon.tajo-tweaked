@@ -2320,7 +2320,7 @@
 	<include name="Activate_similarm">
 		<ondown condition="!String.IsEmpty(Window(home).Property(SpGenrem.0)) + !String.IsEmpty(Window(home).Property(EncodedTitlem)) + [String.IsEqual(ListItem.DBTYPE,artist) | String.IsEqual(ListItem.DBTYPE,album)]">SetFocus(50)</ondown>
 		<ondown condition="!String.IsEmpty(Window(home).Property(SpGenrem.0)) + !String.IsEmpty(Window(home).Property(EncodedTitlem)) + String.IsEqual(ListItem.DBTYPE,artist)">SetProperty(Label_Similarm,$LOCALIZE[31104],home)</ondown>
-		<ondown condition="!String.IsEmpty(Window(home).Property(SpGenrem.0)) + !String.IsEmpty(Window(home).Property(EncodedTitlem)) + String.IsEqual(ListItem.DBTYPE,album)">SetProperty(Label_Similarm,$LOCALIZE[32069],home)</ondown>
+		<ondown condition="!String.IsEmpty(Window(home).Property(SpGenrem.0)) + !String.IsEmpty(Window(home).Property(EncodedTitlem)) + String.IsEqual(ListItem.DBTYPE,album)">SetProperty(Label_Similarm,$LOCALIZE[31669],home)</ondown>
 		<ondown condition="!String.IsEmpty(Window(home).Property(SpGenrem.0)) + !String.IsEmpty(Window(home).Property(EncodedTitlem)) + String.IsEqual(ListItem.DBTYPE,artist)">SetProperty(Info_Similarm,Artist,home)</ondown>
 		<ondown condition="!String.IsEmpty(Window(home).Property(SpGenrem.0)) + !String.IsEmpty(Window(home).Property(EncodedTitlem)) + String.IsEqual(ListItem.DBTYPE,album)">SetProperty(Info_Similarm,Album,home)</ondown>
 		<ondown condition="!String.IsEmpty(Window(home).Property(SpGenrem.0)) + !String.IsEmpty(Window(home).Property(EncodedTitlem)) + String.IsEqual(ListItem.DBTYPE,artist)">SetProperty(Type_Similarm,musicdb://artists/?xsp=%7B%22rules%22%3A%7B%22and%22%3A%5B%7B%22field%22%3A%22genre%22%2C%22operator%22%3A%22contains%22%2C%22value%22%3A%5B%22$VAR[Music_gen]%22%5D%7D%2C%7B%22field%22%3A%22artist%22%2C%22operator%22%3A%22isnot%22%2C%22value%22%3A%5B%22$INFO[Window(Home).Property(EncodedTitlem)]%22%5D%7D%5D%7D%2C%22type%22%3A%22artists%22%7D,home)</ondown>
@@ -2330,7 +2330,7 @@
 	<include name="Activate_similarm_right">
 		<onright condition="!String.IsEmpty(Window(home).Property(SpGenrem.0)) + !String.IsEmpty(Window(home).Property(EncodedTitlem)) + [String.IsEqual(ListItem.DBTYPE,artist) | String.IsEqual(ListItem.DBTYPE,album)]">SetFocus(50)</onright>
 		<onright condition="!String.IsEmpty(Window(home).Property(SpGenrem.0)) + !String.IsEmpty(Window(home).Property(EncodedTitlem)) + String.IsEqual(ListItem.DBTYPE,artist)">SetProperty(Label_Similarm,$LOCALIZE[31104],home)</onright>
-		<onright condition="!String.IsEmpty(Window(home).Property(SpGenrem.0)) + !String.IsEmpty(Window(home).Property(EncodedTitlem)) + String.IsEqual(ListItem.DBTYPE,album)">SetProperty(Label_Similarm,$LOCALIZE[32069],home)</onright>
+		<onright condition="!String.IsEmpty(Window(home).Property(SpGenrem.0)) + !String.IsEmpty(Window(home).Property(EncodedTitlem)) + String.IsEqual(ListItem.DBTYPE,album)">SetProperty(Label_Similarm,$LOCALIZE[31669],home)</onright>
 		<onright condition="!String.IsEmpty(Window(home).Property(SpGenrem.0)) + !String.IsEmpty(Window(home).Property(EncodedTitlem)) + String.IsEqual(ListItem.DBTYPE,artist)">SetProperty(Info_Similarm,Artist,home)</onright>
 		<onright condition="!String.IsEmpty(Window(home).Property(SpGenrem.0)) + !String.IsEmpty(Window(home).Property(EncodedTitlem)) + String.IsEqual(ListItem.DBTYPE,album)">SetProperty(Info_Similarm,Album,home)</onright>
 		<onright condition="!String.IsEmpty(Window(home).Property(SpGenrem.0)) + !String.IsEmpty(Window(home).Property(EncodedTitlem)) + String.IsEqual(ListItem.DBTYPE,artist)">SetProperty(Type_Similarm,musicdb://artists/?xsp=%7B%22rules%22%3A%7B%22and%22%3A%5B%7B%22field%22%3A%22genre%22%2C%22operator%22%3A%22contains%22%2C%22value%22%3A%5B%22$VAR[Music_gen]%22%5D%7D%2C%7B%22field%22%3A%22artist%22%2C%22operator%22%3A%22isnot%22%2C%22value%22%3A%5B%22$INFO[Window(Home).Property(EncodedTitlem)]%22%5D%7D%5D%7D%2C%22type%22%3A%22artists%22%7D,home)</onright>
@@ -2470,7 +2470,7 @@
 						<top>238</top>
 						<left>17</left>
 						<font>fontmusic2</font>
-						<label>[B]$LOCALIZE[32064][/B]</label>
+						<label>[B]$LOCALIZE[31664][/B]</label>
 						<shadowcolor>black</shadowcolor>
 					</control>
 					<control type="textbox" id="$PARAM[title1_actor]">
@@ -5392,7 +5392,7 @@
 			<align>right</align>
 			<font>font14</font>
 			<shadowcolor>shadow</shadowcolor>
-			<label>$LOCALIZE[32049] </label>
+			<label>$LOCALIZE[31649] </label>
 		</control>
 		<control type="label">
 			<visible>Control.HasFocus(9022)</visible>

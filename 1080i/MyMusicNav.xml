@@ -199,7 +199,7 @@
 				<control type="button" id="16">
 					<visible>!Container.Content(musicvideos) + !String.StartsWith(container.folderpath,library://video/musicvideos/) + !String.StartsWith(container.folderpath,videodb://musicvideos)</visible>
 					<description>PartyMode</description>
-					<label>$LOCALIZE[32085]</label>
+					<label>$LOCALIZE[31685]</label>
 					<textwidth>365</textwidth>
 					<include>ButtonCommonValues</include>
 				</control>
@@ -207,7 +207,7 @@
 					<visible>Skin.HasSetting(SettingCommon)</visible>
 					<visible>System.HasAddon(script.skinvariables) + !String.IsEqual(System.AddonVersion(script.skinvariables),0.2.5)</visible>
 					<description>PartyMode musicvideos</description>
-					<label>$LOCALIZE[32086]</label>
+					<label>$LOCALIZE[31686]</label>
 					<textwidth>365</textwidth>
 					<include>ButtonCommonValues</include>
 					<onclick>ClearProperty(MediaMenu,Home)</onclick>
@@ -241,7 +241,7 @@
 				<control type="button" id="193">
 					<visible>System.HasAddon(script.videolinks)</visible>
 					<description>Search videolinks</description>
-					<label>$LOCALIZE[32078]</label>
+					<label>$LOCALIZE[31678]</label>
 					<textwidth>365</textwidth>
 					<include>ButtonCommonValues</include>
 					<onclick>ClearProperty(MediaMenu,Home)</onclick>

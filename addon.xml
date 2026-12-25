@@ -1,4 +1,4 @@
-<addon id="skin.aeon.tajo.tweaked" name="Aeon Tajo Tweaked" provider-name="Kodi-Allen" version="1.0.1">
+<addon id="skin.aeon.tajo.tweaked" name="Aeon Tajo Tweaked" provider-name="Kodi-Allen" version="1.0.2">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0"/>
 		<import addon="script.skinshortcuts" version="0.4.5"/>
@@ -34,7 +34,7 @@
 			<screenshot>resources/screenshot-09.jpg</screenshot>
 			<screenshot>resources/screenshot-10.jpg</screenshot>
 		</assets>
-		<news>v1.0.1: Restores the classic Aeon Tajo Leia-style horizontal home menu and typography on Kodi 21 Omega. Also fixes four-digit Live TV channel-number overlap.</news>
+		<news>v1.0.2: Fixes missing skin texts on Kodi 22 Piers.[CR]v1.0.1: Restores the classic Aeon Tajo Leia-style horizontal home menu and typography on Kodi 21 Omega. Also fixes four-digit Live TV channel-number overlap.</news>
 		<summary lang="en_AU">Aeon Tajo Tweaked</summary>
 		<summary lang="en_GB">Aeon Tajo Tweaked</summary>
 		<summary lang="en_NZ">Aeon Tajo Tweaked</summary>

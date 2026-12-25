@@ -187,30 +187,30 @@
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.Setcolor(flat_back,31971,FF2ccdc9,special://skin/colors/extras/colors.xml)</onclick>
 					</control>
 					<control type="button" id="139">
-						<label>$LOCALIZE[32051]</label>
+						<label>$LOCALIZE[31651]</label>
 						<font>font15</font>
 						<width>1128</width>
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.SetString(choice_color,2)</onclick>
-						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.Setcolor(theme_text,32051,FF2ccdc9,special://skin/colors/extras/textcolors.xml)</onclick>
+						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.Setcolor(theme_text,31651,FF2ccdc9,special://skin/colors/extras/textcolors.xml)</onclick>
 					</control>
 					<control type="button" id="159">
 						<visible>!Skin.HasSetting(noshow_watched) | !Skin.HasSetting(noshow_unwatched) | !Skin.HasSetting(noshow_resumable) | !Skin.HasSetting(noshow_episodes)</visible>
-						<label>$LOCALIZE[32052]</label>
+						<label>$LOCALIZE[31652]</label>
 						<font>font15</font>
 						<width>1316</width>
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.SetString(choice_color,3)</onclick>
-						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.Setcolor(mark_color,32052,FFff0303,special://skin/colors/extras/markcolors.xml)</onclick>
+						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.Setcolor(mark_color,31652,FFff0303,special://skin/colors/extras/markcolors.xml)</onclick>
 					</control>
 					<control type="radiobutton" id="351">
 						<width>1316</width>
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label>$LOCALIZE[32123]</label>
+						<label>$LOCALIZE[31723]</label>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.ToggleSetting(noshow_episodes)</onclick>
 						<selected>Skin.HasSetting(noshow_episodes)</selected>
 					</control>
@@ -219,7 +219,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label>$LOCALIZE[32121]</label>
+						<label>$LOCALIZE[31721]</label>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.ToggleSetting(noshow_resumable)</onclick>
 						<selected>Skin.HasSetting(noshow_resumable)</selected>
 					</control>
@@ -228,7 +228,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label>$LOCALIZE[32122]</label>
+						<label>$LOCALIZE[31722]</label>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.ToggleSetting(noshow_unwatched)</onclick>
 						<selected>Skin.HasSetting(noshow_unwatched)</selected>
 					</control>
@@ -237,13 +237,13 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label>$LOCALIZE[32042]</label>
+						<label>$LOCALIZE[31642]</label>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.ToggleSetting(noshow_watched)</onclick>
 						<selected>Skin.HasSetting(noshow_watched)</selected>
 					</control>
 					<control type="button" id="399">
 						<visible>!Skin.HasSetting(noshow_watched)</visible>
-						<label>$LOCALIZE[32055]</label>
+						<label>$LOCALIZE[31655]</label>
 						<font>font15</font>
 						<width>1316</width>
 						<height>80</height>
@@ -260,7 +260,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label>$LOCALIZE[32020]</label>
+						<label>$LOCALIZE[31620]</label>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.ToggleSetting(Coloured.icons)</onclick>
 						<selected>Skin.HasSetting(Coloured.icons)</selected>
 					</control>
@@ -271,7 +271,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label>$LOCALIZE[32093]</label>
+						<label>$LOCALIZE[31693]</label>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.ToggleSetting(ColorCode)</onclick>
 						<selected>Skin.HasSetting(ColorCode)</selected>
 					</control>
@@ -282,7 +282,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label>$LOCALIZE[32131]</label>
+						<label>$LOCALIZE[31731]</label>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.ToggleSetting(Disable.ShelfFolderNameCases)</onclick>
 						<selected>!Skin.HasSetting(Disable.ShelfFolderNameCases)</selected>
 					</control>
@@ -293,7 +293,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label>$LOCALIZE[32056]</label>
+						<label>$LOCALIZE[31656]</label>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.ToggleSetting(anim_panscan)</onclick>
 						<selected>Skin.HasSetting(anim_panscan)</selected>
 					</control>
@@ -428,7 +428,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label>$LOCALIZE[32017]</label>
+						<label>$LOCALIZE[31617]</label>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.ToggleSetting(OnlineRating)</onclick>
 						<selected>Skin.HasSetting(OnlineRating)</selected>
 					</control>
@@ -441,7 +441,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label>$LOCALIZE[32001]</label>
+						<label>$LOCALIZE[31601]</label>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.ToggleSetting(playTrailer)</onclick>
 						<selected>Skin.HasSetting(playTrailer)</selected>
 					</control>
@@ -452,7 +452,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label> -- $LOCALIZE[32006]</label>
+						<label> -- $LOCALIZE[31606]</label>
 						<visible>Skin.HasSetting(playTrailer)</visible>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.Reset(StartTrailer)</onclick>
 						<selected>!String.IsEqual(Skin.String(StartTrailer),10)</selected>
@@ -464,7 +464,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label> -- $LOCALIZE[32007]</label>
+						<label> -- $LOCALIZE[31607]</label>
 						<visible>Skin.HasSetting(playTrailer)</visible>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.SetString(StartTrailer,10)</onclick>
 						<selected>String.IsEqual(Skin.String(StartTrailer),10)</selected>
@@ -556,7 +556,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label>$LOCALIZE[32010]</label>
+						<label>$LOCALIZE[31610]</label>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.ToggleSetting(PlayPreviewM)</onclick>
 						<selected>Skin.HasSetting(PlayPreviewM)</selected>
 					</control>
@@ -569,7 +569,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label>$LOCALIZE[32129]</label>
+						<label>$LOCALIZE[31729]</label>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.ToggleSetting(playMusicVideo)</onclick>
 						<selected>Skin.HasSetting(playMusicVideo)</selected>
 					</control>
@@ -580,7 +580,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label> -- $LOCALIZE[32006]</label>
+						<label> -- $LOCALIZE[31606]</label>
 						<visible>Skin.HasSetting(playMusicVideo)</visible>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.Reset(StartMusicVideo)</onclick>
 						<selected>!String.IsEqual(Skin.String(StartMusicVideo),10)</selected>
@@ -592,7 +592,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label> -- $LOCALIZE[32007]</label>
+						<label> -- $LOCALIZE[31607]</label>
 						<visible>Skin.HasSetting(playMusicVideo)</visible>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.SetString(StartMusicVideo,10)</onclick>
 						<selected>String.IsEqual(Skin.String(StartMusicVideo),10)</selected>
@@ -628,7 +628,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label>$LOCALIZE[32048]</label>
+						<label>$LOCALIZE[31648]</label>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.ToggleSetting(VerticalMenu)</onclick>
 						<selected>Skin.HasSetting(VerticalMenu)</selected>
 					</control>
@@ -639,7 +639,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label>$LOCALIZE[32014]</label>
+						<label>$LOCALIZE[31614]</label>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.ToggleSetting(melodyForHome)</onclick>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Stop</onclick>
 						<selected>Skin.HasSetting(melodyForHome)</selected>
@@ -649,7 +649,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label> -- $LOCALIZE[32012]</label>
+						<label> -- $LOCALIZE[31612]</label>
 						<visible>Skin.HasSetting(melodyForHome) + !String.IsEqual(Skin.String(melodyPlaylist),special://skin/tajo_melodies)</visible>
 						<label2>[COLOR $INFO[Skin.String(theme_text)]]$INFO[Skin.String(melodyPlaylist)][/COLOR]</label2>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.SetPath(melodyPlaylist)</onclick>
@@ -660,7 +660,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label> -- $LOCALIZE[32012]</label>
+						<label> -- $LOCALIZE[31612]</label>
 						<visible>Skin.HasSetting(melodyForHome) + String.IsEqual(Skin.String(melodyPlaylist),special://skin/tajo_melodies)</visible>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.SetPath(melodyPlaylist)</onclick>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Stop</onclick>
@@ -670,7 +670,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label> --- $LOCALIZE[32013]</label>
+						<label> --- $LOCALIZE[31613]</label>
 						<visible>Skin.HasSetting(melodyForHome) + !String.IsEqual(Skin.String(melodyPlaylist),special://skin/tajo_melodies)</visible>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.SetString(melodyPlaylist,special://skin/tajo_melodies)</onclick>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Stop</onclick>
@@ -712,7 +712,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label>$LOCALIZE[32024]</label>
+						<label>$LOCALIZE[31624]</label>
 						<visible>String.IsEmpty(Skin.String(Def_back))</visible>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.ToggleSetting(HomeAnimation)</onclick>
 						<selected>!Skin.HasSetting(HomeAnimation)</selected>
@@ -864,7 +864,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label>$LOCALIZE[32102]</label>
+						<label>$LOCALIZE[31702]</label>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.ToggleSetting(Themoviedb_info)</onclick>
 						<selected>Skin.HasSetting(Themoviedb_info)</selected>
 					</control>
@@ -888,7 +888,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label>$LOCALIZE[32021]</label>
+						<label>$LOCALIZE[31621]</label>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.ToggleSetting(SearchExtras)</onclick>
 						<selected>Skin.HasSetting(SearchExtras)</selected>
 					</control>
@@ -900,7 +900,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label>$LOCALIZE[32034]</label>
+						<label>$LOCALIZE[31634]</label>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.ToggleSetting(SearchExtrasMusic)</onclick>
 						<selected>Skin.HasSetting(SearchExtrasMusic)</selected>
 					</control>
@@ -910,7 +910,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label>-- $LOCALIZE[32026]</label>
+						<label>-- $LOCALIZE[31626]</label>
 						<visible>Skin.HasSetting(SearchExtras) | Skin.HasSetting(SearchExtrasMusic)</visible>
 						<label2>[COLOR $INFO[Skin.String(theme_text)]]$INFO[Skin.String(extras_folder)][/COLOR]</label2>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.SetString(extras_folder)</onclick>
@@ -923,7 +923,7 @@
 						<height>70</height>
 						<textoffsetx>30</textoffsetx>
 						<font>font15</font>
-						<label>$LOCALIZE[32065]</label>
+						<label>$LOCALIZE[31665]</label>
 						<onclick condition="!Skin.HasSetting(Kiosk.Enabled)">Skin.ToggleSetting(similars)</onclick>
 						<selected>Skin.HasSetting(similars)</selected>
 					</control>
@@ -995,7 +995,7 @@
 						<autoscroll time="4000" delay="5000" repeat="6000">true</autoscroll>
 						<align>left</align>
 						<aligny>top</aligny>
-						<label>$LOCALIZE[32040]</label>
+						<label>$LOCALIZE[31640]</label>
 					</control>
 					<control type="textbox">
 						<top>780</top>
@@ -1006,7 +1006,7 @@
 						<textcolor>grey2</textcolor>
 						<align>left</align>
 						<aligny>top</aligny>
-						<label>$LOCALIZE[32043]</label>
+						<label>$LOCALIZE[31643]</label>
 					</control>
 					<include condition="!Skin.HasSetting(SettingCommon)">CommonSetting</include>
 				</control>

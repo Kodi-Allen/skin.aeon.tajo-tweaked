@@ -144,9 +144,9 @@
 					<visible>System.HasAddon(plugin.video.themoviedb.helper)</visible>
 				</item>
 				<item>
-					<label>$LOCALIZE[32097]</label>
+					<label>$LOCALIZE[31697]</label>
 					<onclick>Skin.SetString(ItemToEdit.Widget,plugin://plugin.video.themoviedb.helper?info=most_voted&amp;type=movie)</onclick>
-					<onclick>Skin.SetString(ItemToEdit.WidgetLabel,$LOCALIZE[32097])</onclick>
+					<onclick>Skin.SetString(ItemToEdit.WidgetLabel,$LOCALIZE[31697])</onclick>
 					<onclick>Skin.SetString(ItemToEdit.WidgetType,1)</onclick>
 					<onclick>Dialog.Close(1124)</onclick>
 					<visible>System.HasAddon(plugin.video.themoviedb.helper)</visible>
@@ -197,17 +197,17 @@
 					<visible>System.HasAddon(plugin.video.themoviedb.helper)</visible>
 				</item>
 				<item>
-					<label>$LOCALIZE[32099]</label>
+					<label>$LOCALIZE[31699]</label>
 					<onclick>Skin.SetString(ItemToEdit.Widget,plugin://plugin.video.themoviedb.helper?info=most_voted&amp;type=tv)</onclick>
-					<onclick>Skin.SetString(ItemToEdit.WidgetLabel,$LOCALIZE[32099])</onclick>
+					<onclick>Skin.SetString(ItemToEdit.WidgetLabel,$LOCALIZE[31699])</onclick>
 					<onclick>Skin.SetString(ItemToEdit.WidgetType,1)</onclick>
 					<onclick>Dialog.Close(1124)</onclick>
 					<visible>System.HasAddon(plugin.video.themoviedb.helper)</visible>
 				</item>
 				<item>
-					<label>$LOCALIZE[32100]</label>
+					<label>$LOCALIZE[31700]</label>
 					<onclick>Skin.SetString(ItemToEdit.Widget,special://skin/extras/playlists/random_tvshows.xsp)</onclick>
-					<onclick>Skin.SetString(ItemToEdit.WidgetLabel,$LOCALIZE[32100])</onclick>
+					<onclick>Skin.SetString(ItemToEdit.WidgetLabel,$LOCALIZE[31700])</onclick>
 					<onclick>Skin.SetString(ItemToEdit.WidgetType,1)</onclick>
 					<onclick>Dialog.Close(1124)</onclick>
 				</item>
@@ -261,9 +261,9 @@
 					<onclick>Dialog.Close(1124)</onclick>
 				</item>
 				<item>
-					<label>$LOCALIZE[32101]</label>
+					<label>$LOCALIZE[31701]</label>
 					<onclick>Skin.SetString(ItemToEdit.Widget,special://skin/extras/playlists/random_artists.xsp)</onclick>
-					<onclick>Skin.SetString(ItemToEdit.WidgetLabel,$LOCALIZE[32101])</onclick>
+					<onclick>Skin.SetString(ItemToEdit.WidgetLabel,$LOCALIZE[31701])</onclick>
 					<onclick>Skin.SetString(ItemToEdit.WidgetType,1)</onclick>
 					<onclick>Dialog.Close(1124)</onclick>
 				</item>

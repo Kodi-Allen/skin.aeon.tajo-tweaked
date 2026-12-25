@@ -709,7 +709,7 @@
 				<font>font14_bold</font>
 				<textcolor>white</textcolor>
 				<shadowcolor>black</shadowcolor>
-				<label>$LOCALIZE[32125]</label>
+				<label>$LOCALIZE[31725]</label>
 			</control>
 			<control type="group">
 				<animation effect="slide" start="0,0" end="0,-25" time="150" tween="sine" easing="inout" condition="Control.HasFocus(59560)">Conditional</animation>

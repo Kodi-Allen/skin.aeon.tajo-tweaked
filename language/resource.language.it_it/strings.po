@@ -1599,487 +1599,487 @@ msgctxt "#31999"
 msgid "Screensaver Netflix style in media views"
 msgstr "Salvaschermo in stile Netflix nelle visualizzazioni multimediali"
 
-msgctxt "#32000"
+msgctxt "#31600"
 msgid "When in idle state for two minutes within a media view, a fullscreen slideshow of movies, TV shows, or artists' fanarts will be displayed, according to the section being browsed."
 msgstr ""
 
-msgctxt "#32001"
+msgctxt "#31601"
 msgid "Play automatically movie trailers in video views"
 msgstr "Riproduci automaticamente i trailer dei film nelle visualizzazioni video"
 
-msgctxt "#32002"
+msgctxt "#31602"
 msgid "When you browse the video views and pause on a movie or TV show for a few seconds, the trailer automatically plays in a window."
 msgstr ""
 
-msgctxt "#32003"
+msgctxt "#31603"
 msgid "All devices"
 msgstr "Tutti i dispositivi"
 
-msgctxt "#32004"
+msgctxt "#31604"
 msgid "Powerful devices"
 msgstr "Dispositivi potenti"
 
-msgctxt "#32005"
+msgctxt "#31605"
 msgid "Most powerful devices"
 msgstr "Dispositivi più potenti"
 
-msgctxt "#32006"
+msgctxt "#31606"
 msgid "Delay 5 seconds"
 msgstr ""
 
-msgctxt "#32007"
+msgctxt "#31607"
 msgid "Delay 12 seconds"
 msgstr ""
 
-msgctxt "#32008"
+msgctxt "#31608"
 msgid "Info view 2"
 msgstr "Vista info 2"
 
-msgctxt "#32009"
+msgctxt "#31609"
 msgid "Info view 1"
 msgstr "Vista info 1"
 
-msgctxt "#32010"
+msgctxt "#31610"
 msgid "Play automatically songs while browsing music"
 msgstr "Riproduci automaticamente i brani mentre navighi nella musica"
 
-msgctxt "#32011"
+msgctxt "#31611"
 msgid "Enable automatic playback of songs from the current artist or album as background music while browsing music views."
 msgstr ""
 
-msgctxt "#32012"
+msgctxt "#31612"
 msgid "Set path to use another melodies music folder"
 msgstr ""
 
-msgctxt "#32013"
+msgctxt "#31613"
 msgid "Clear current path and back to default melodies music folder"
 msgstr ""
 
-msgctxt "#32014"
+msgctxt "#31614"
 msgid "Play melodies while in Home & Settings screens"
 msgstr ""
 
-msgctxt "#32015"
+msgctxt "#31615"
 msgid "Show only background"
 msgstr "Mostra solo sfondo"
 
-msgctxt "#32016"
+msgctxt "#31616"
 msgid "TheMovieDb Helper provides data to display online ratings and additional information for movies and TV shows"
 msgstr ""
 
-msgctxt "#32017"
+msgctxt "#31617"
 msgid "Show online ratings for movies and TV shows"
 msgstr "Mostra valutazioni in linea per film e serie TV"
 
-msgctxt "#32018"
+msgctxt "#31618"
 msgid "You have to restart Kodi for this option to take effect once the option has been activated. TMDb and Trakt should work out of the box. Metacritic and Rottentomatoes ratings require an OMDb API key. Get an OMDb API Key at http://www.omdbapi.com/apikey.aspx and afterward input the OMDb API Key into the TheMovieDb Helper settings."
 msgstr ""
 
-msgctxt "#32019"
+msgctxt "#31619"
 msgid "Resource image addon for displaying coloured studio icons throughout the skin."
 msgstr "Immagine dell'add-on della risorsa per la visualizzazione di icone colorate dello studio su tutta la skin."
 
-msgctxt "#32020"
+msgctxt "#31620"
 msgid "Show colour icons for audio/video information"
 msgstr ""
 
-msgctxt "#32021"
+msgctxt "#31621"
 msgid "Show extra features for movies and TV shows"
 msgstr "Mostra funzionalità extra per film e serie TV"
 
-msgctxt "#32022"
+msgctxt "#31622"
 msgid "Display the additional features (media files) placed by the user in the 'extras' folder for a movie or TV show. Remember to modify your advancedsettings.xml file if needed."
 msgstr ""
 
-msgctxt "#32023"
+msgctxt "#31623"
 msgid "Show extras"
 msgstr "Mostra extra"
 
-msgctxt "#32024"
+msgctxt "#31624"
 msgid "Enable shifting colours effect in the default Aeon Tajo's background"
 msgstr ""
 
-msgctxt "#32025"
+msgctxt "#31625"
 msgid "Activate a shifting colours effect in the default Aeon Tajo's background (only in the Home screen)."
 msgstr ""
 
-msgctxt "#32026"
+msgctxt "#31626"
 msgid "Name of user's additional features folder (if different to 'extras')"
 msgstr "Nome della cartella delle funzionalità aggiuntive dell'utente (se diversa da \"extra\")"
 
-msgctxt "#32027"
+msgctxt "#31627"
 msgid "Select image to show as background instead of default"
 msgstr "Seleziona immagine da mostrare come sfondo anziché come predefinita"
 
-msgctxt "#32028"
+msgctxt "#31628"
 msgid "Browse for image"
 msgstr "Cerca immagine"
 
-msgctxt "#32029"
+msgctxt "#31629"
 msgid "Show Music videos"
 msgstr "Mostra video musicali"
 
-msgctxt "#32030"
+msgctxt "#31630"
 msgid "Show Albums"
 msgstr "Mostra album"
 
-msgctxt "#32031"
+msgctxt "#31631"
 msgid "Show Songs"
 msgstr "Mostra brani"
 
-msgctxt "#32032"
+msgctxt "#31632"
 msgid "Blurred album image as background"
 msgstr "Immagine sfocata dell'album come sfondo"
 
-msgctxt "#32033"
+msgctxt "#31633"
 msgid "Browse for path"
 msgstr "Cerca percorso"
 
-msgctxt "#32034"
+msgctxt "#31634"
 msgid "Show extra features for music albums"
 msgstr "Mostra funzionalità aggiuntive per gli album musicali"
 
-msgctxt "#32035"
+msgctxt "#31635"
 msgid "Display the additional features (media files) placed by the user in the 'extras' folder for a music album. Remember to modify your advancedsettings.xml file if needed."
 msgstr ""
 
-msgctxt "#32036"
+msgctxt "#31636"
 msgid "When you browse the video views and pause on a movie or TV show for a few seconds, the main theme automatically plays in the background. This feature requires the user to place an mp3 file with the theme in the root folder of the movie or TV show. This file must be named theme.mp3."
 msgstr ""
 
-msgctxt "#32037"
+msgctxt "#31637"
 msgid "Shows the normal poster (poster.jpg) in movies and TV shows views."
 msgstr "Mostra il poster normale (poster.jpg) nelle visualizzazioni di film e serie TV."
 
-msgctxt "#32038"
+msgctxt "#31638"
 msgid "Shows the animated poster (animatedposter.gif) in movies and TV shows views."
 msgstr "Mostra il poster animato (animatedposter.gif) nelle visualizzazioni di film e serie TV."
 
-msgctxt "#32039"
+msgctxt "#31639"
 msgid "Shows the available extra posters (poster1.jpg, poster2.jpg, poster3.jpg...) in movies and TV shows views."
 msgstr ""
 
-msgctxt "#32040"
+msgctxt "#31640"
 msgid "Thanks for using Aeon Tajo, I really hope you enjoy it! Creating and maintaining a skin for Kodi is very hard and requires hundreds of hours of work. If you like Aeon Tajo and you’re willing to support it, you’ll get:[CR][CR] [B]***[/B] Exclusive access to hidden Aeon Tajo’s features, such as browsing and playing of the user’s extra content directly from media views, and some more. [CR] [B]***[/B] Frequent updates of Aeon Tajo, containing new features and bug fixes. [CR] [B]***[/B] Videos, media packs and articles with detailed instructions to take advantage of the many features of Aeon Tajo to the full. [CR][CR]For more information, visit [B][COLOR=themecolor]patreon.com[/B][/COLOR] and search for the creator [COLOR=themecolor][B]Aeon Tajo[/B][/COLOR], or go to [COLOR=themecolor][B]patreon.com/aeontajo[/B][/COLOR]. Thanks!"
 msgstr "Grazie per aver utilizzato Aeon Tajo, spero davvero che ti piaccia! Creare e mantenere una skin per Kodi è molto difficile e richiede centinaia di ore di lavoro. Se ti piace Aeon Tajo e sei disposto a supportarlo, otterrai:[CR][CR] [B]***[/B] Accesso esclusivo alle funzionalità nascoste di Aeon Tajo, come la navigazione e la riproduzione del contenuti extra dell'utente direttamente dalle visualizzazioni multimediali e altro ancora. [CR] [B]***[/B] Aggiornamenti frequenti di Aeon Tajo, contenenti nuove funzionalità e correzioni di bug. [CR] [B]***[/B] Video, media pack e articoli con istruzioni dettagliate per sfruttare appieno le numerose funzionalità di Aeon Tajo. [CR][CR]Per ulteriori informazioni, visita [B][COLOR=themecolor]patreon.com[/B][/COLOR] e cerca il creatore [COLOR=themecolor][B]Aeon Tajo[/B][ /COLOR], o vai su [COLOR=themecolor][B]patreon.com/aeontajo[/B][/COLOR]. Grazie!"
 
-msgctxt "#32041"
+msgctxt "#31641"
 msgid "Blurred album image as background in music visualisation screen"
 msgstr "Immagine sfocata dell'album come sfondo nella schermata di visualizzazione della musica"
 
-msgctxt "#32042"
+msgctxt "#31642"
 msgid "Hide watched mark in video views"
 msgstr ""
 
-msgctxt "#32043"
+msgctxt "#31643"
 msgid "Disclaimer: Aeon Tajo does not provide any media content or sources. Users must provide their own content. Support will not be provided for any 'builds' nor online addons that offer copyrighted content."
 msgstr "Dichiarazione di non responsabilità: Aeon Tajo non fornisce alcun contenuto o fonte multimediale. Gli utenti devono fornire i propri contenuti. Non verrà fornito supporto per alcuna \"build\" né add-on in linea che offrono contenuti protetti da copyright."
 
-msgctxt "#32044"
+msgctxt "#31644"
 msgid "Change to "
 msgstr "Cambia in "
 
-msgctxt "#32045"
+msgctxt "#31645"
 msgid "Remember that you should adapt your advancedsetting.xml file to reflect this change, so as to prevent your extras content to be added inadvertently to the Kodi library."
 msgstr "Ricorda che dovresti adattare il tuo file advancedsetting.xml per riflettere questa modifica, in modo da evitare che i tuoi contenuti extra vengano aggiunti inavvertitamente alla libreria di Kodi."
 
-msgctxt "#32046"
+msgctxt "#31646"
 msgid "Filmstrip"
 msgstr "Filmina"
 
-msgctxt "#32047"
+msgctxt "#31647"
 msgid "Select + Right Stick"
 msgstr "Seleziona + levetta destra"
 
-msgctxt "#32048"
+msgctxt "#31648"
 msgid "Vertical Home menu"
 msgstr ""
 
-msgctxt "#32049"
+msgctxt "#31649"
 msgid "Eject disc"
 msgstr ""
 
-msgctxt "#32050"
+msgctxt "#31650"
 msgid "Play with PreShow"
 msgstr ""
 
-msgctxt "#32051"
+msgctxt "#31651"
 msgid "Highlighted text colour"
 msgstr ""
 
-msgctxt "#32052"
+msgctxt "#31652"
 msgid "Watched mark colour"
 msgstr ""
 
-msgctxt "#32053"
+msgctxt "#31653"
 msgid "Current"
 msgstr ""
 
-msgctxt "#32054"
+msgctxt "#31654"
 msgid "Selected"
 msgstr ""
 
-msgctxt "#32055"
+msgctxt "#31655"
 msgid "Watched mark shape"
 msgstr ""
 
-msgctxt "#32056"
+msgctxt "#31656"
 msgid "Sliding background fanarts"
 msgstr ""
 
-msgctxt "#32057"
+msgctxt "#31657"
 msgid "Kodi add-ons settings"
 msgstr ""
 
-msgctxt "#32058"
+msgctxt "#31658"
 msgid "Install and update add-ons"
 msgstr ""
 
-msgctxt "#32059"
+msgctxt "#31659"
 msgid "Download add-ons"
 msgstr ""
 
-msgctxt "#32060"
+msgctxt "#31660"
 msgid "Show Browser"
 msgstr ""
 
-msgctxt "#32061"
+msgctxt "#31661"
 msgid "Hide Browser"
 msgstr ""
 
-msgctxt "#32062"
+msgctxt "#31662"
 msgid "Narrow view"
 msgstr ""
 
-msgctxt "#32063"
+msgctxt "#31663"
 msgid "Wide view"
 msgstr ""
 
-msgctxt "#32064"
+msgctxt "#31664"
 msgid "Actors in other movies and TV shows"
 msgstr ""
 
-msgctxt "#32065"
+msgctxt "#31665"
 msgid "Show similar movies/TV shows and artists/albums"
 msgstr ""
 
-msgctxt "#32066"
+msgctxt "#31666"
 msgid "Opens a new window in some video/music views showing other movies/TV shows or artists/albums similar or related to the current item."
 msgstr ""
 
-msgctxt "#32067"
+msgctxt "#31667"
 msgid "Show similar"
 msgstr ""
 
-msgctxt "#32068"
+msgctxt "#31668"
 msgid "Classic"
 msgstr ""
 
-msgctxt "#32069"
+msgctxt "#31669"
 msgid "Similar albums"
 msgstr ""
 
-msgctxt "#32070"
+msgctxt "#31670"
 msgid "No similar found"
 msgstr ""
 
-msgctxt "#32071"
+msgctxt "#31671"
 msgid "Wikipedia"
 msgstr ""
 
-msgctxt "#32072"
+msgctxt "#31672"
 msgid "Click to select and open article's links"
 msgstr ""
 
-msgctxt "#32073"
+msgctxt "#31673"
 msgid "Click to search..."
 msgstr ""
 
-msgctxt "#32074"
+msgctxt "#31674"
 msgid "Fetch music video links"
 msgstr ""
 
-msgctxt "#32075"
+msgctxt "#31675"
 msgid "[B]CONFIGURE GAME SETTINGS[/B][CR][CR]Change gameplay options[CR]Keyboard settings · Configure rewind settings"
 msgstr ""
 
-msgctxt "#32076"
+msgctxt "#31676"
 msgid "Narrow list"
 msgstr ""
 
-msgctxt "#32077"
+msgctxt "#31677"
 msgid "Wide list"
 msgstr ""
 
-msgctxt "#32078"
+msgctxt "#31678"
 msgid "Update videolinks"
 msgstr ""
 
-msgctxt "#32079"
+msgctxt "#31679"
 msgid "Play all music videos"
 msgstr ""
 
-msgctxt "#32080"
+msgctxt "#31680"
 msgid "No bookmarks created yet"
 msgstr ""
 
-msgctxt "#32081"
+msgctxt "#31681"
 msgid "Choose where to start"
 msgstr ""
 
-msgctxt "#32082"
+msgctxt "#31682"
 msgid "Browse the list and click"
 msgstr ""
 
-msgctxt "#32083"
+msgctxt "#31683"
 msgid "Show OSD controls"
 msgstr ""
 
-msgctxt "#32084"
+msgctxt "#31684"
 msgid "Preparing list of music videos, please wait..."
 msgstr ""
 
-msgctxt "#32085"
+msgctxt "#31685"
 msgid "Songs party mode"
 msgstr ""
 
-msgctxt "#32086"
+msgctxt "#31686"
 msgid "Videolinks party mode"
 msgstr ""
 
-msgctxt "#32087"
+msgctxt "#31687"
 msgid "No videolinks found"
 msgstr ""
 
-msgctxt "#32088"
+msgctxt "#31688"
 msgid "Click or arrow keys while playing to show the OSD"
 msgstr ""
 
-msgctxt "#32089"
+msgctxt "#31689"
 msgid "While playing..."
 msgstr ""
 
-msgctxt "#32090"
+msgctxt "#31690"
 msgid "Click or arrow keys to show the OSD"
 msgstr ""
 
-msgctxt "#32091"
+msgctxt "#31691"
 msgid "Shows the normal thumb (folder.jpg) in artists and albums music views."
 msgstr ""
 
-msgctxt "#32092"
+msgctxt "#31692"
 msgid "Shows the animated thumb (animatedthumb.gif) in artists and albums music views."
 msgstr ""
 
-msgctxt "#32093"
+msgctxt "#31693"
 msgid "Show a colour strip code on video elements"
 msgstr ""
 
-msgctxt "#32094"
+msgctxt "#31694"
 msgid "Allows to quickly identify video file quality using a colour strip code when browsing movies and episodes in video views"
 msgstr ""
 
-msgctxt "#32095"
+msgctxt "#31695"
 msgid "Library using Global Search"
 msgstr ""
 
-msgctxt "#32096"
+msgctxt "#31696"
 msgid "TheMovieDB"
 msgstr ""
 
-msgctxt "#32097"
+msgctxt "#31697"
 msgid "Most Voted Movies"
 msgstr ""
 
-msgctxt "#32098"
+msgctxt "#31698"
 msgid "Crew"
 msgstr ""
 
-msgctxt "#32099"
+msgctxt "#31699"
 msgid "Most Voted Shows"
 msgstr ""
 
-msgctxt "#32100"
+msgctxt "#31700"
 msgid "Random Shows"
 msgstr ""
 
-msgctxt "#32101"
+msgctxt "#31701"
 msgid "Random Artists"
 msgstr ""
 
-msgctxt "#32102"
+msgctxt "#31702"
 msgid "Online info from TheMovieDB.org for videos"
 msgstr ""
 
-msgctxt "#32103"
+msgctxt "#31703"
 msgid "Get online info from TheMovieDB.org in movie and TVshow's info screen and widgets"
 msgstr ""
 
-msgctxt "#32104"
+msgctxt "#31704"
 msgid "Snow effect - Off"
 msgstr ""
 
-msgctxt "#32105"
+msgctxt "#31705"
 msgid "Snow effect - Light"
 msgstr ""
 
-msgctxt "#32106"
+msgctxt "#31706"
 msgid "Snow effect - Medium"
 msgstr ""
 
-msgctxt "#32107"
+msgctxt "#31707"
 msgid "Snow effect - Heavy"
 msgstr ""
 
-msgctxt "#32108"
+msgctxt "#31708"
 msgid "Snow effect - Blizzard"
 msgstr ""
 
-msgctxt "#32109"
+msgctxt "#31709"
 msgid "Click or arrow keys to exit"
 msgstr ""
 
-msgctxt "#32110"
+msgctxt "#31710"
 msgid "Rewind"
 msgstr ""
 
-msgctxt "#32111"
+msgctxt "#31711"
 msgid "Fast forward"
 msgstr ""
 
-msgctxt "#32112"
+msgctxt "#31712"
 msgid "Step back"
 msgstr ""
 
-msgctxt "#32113"
+msgctxt "#31713"
 msgid "Step forward"
 msgstr ""
 
-msgctxt "#32114"
+msgctxt "#31714"
 msgid "Previous chapter"
 msgstr ""
 
-msgctxt "#32115"
+msgctxt "#31715"
 msgid "Next chapter"
 msgstr ""
 
-msgctxt "#32116"
+msgctxt "#31716"
 msgid "Previous channel"
 msgstr ""
 
-msgctxt "#32117"
+msgctxt "#31717"
 msgid "Next channel"
 msgstr ""
 
-msgctxt "#32118"
+msgctxt "#31718"
 msgid "Show lyrics"
 msgstr ""
 
-msgctxt "#32119"
+msgctxt "#31719"
 msgid "Hide lyrics"
 msgstr ""
 
-msgctxt "#32120"
+msgctxt "#31720"
 msgid "Adjust lyrics"
 msgstr ""
 
@@ -2151,79 +2151,79 @@ msgstr ""
 #~ msgid "Color for items selected"
 #~ msgstr "Colore per gli elementi selezionati"
 
-#~ msgctxt "#32000"
+#~ msgctxt "#31600"
 #~ msgid "Displays a fullscreen slideshow of movies, TV shows or artists' fanarts (depending on the section the user is browsing) when 2 minutes go by in idle state inside a media view"
 #~ msgstr "Visualizza una presentazione a schermo intero di film, serie TV o fanart di artisti (a seconda della sezione che l'utente sta navigando) quando passano 2 minuti in stato di inattività all'interno di una visualizzazione multimediale"
 
-#~ msgctxt "#32002"
+#~ msgctxt "#31602"
 #~ msgid "Plays the movie trailer automatically in a window after some seconds when browsing through movie views"
 #~ msgstr "Riproduce automaticamente il trailer del film in una finestra dopo alcuni secondi durante la navigazione tra le visualizzazioni dei film"
 
-#~ msgctxt "#32006"
+#~ msgctxt "#31606"
 #~ msgid " - Delay 5 seconds"
 #~ msgstr " - Ritardo 5 secondi"
 
-#~ msgctxt "#32007"
+#~ msgctxt "#31607"
 #~ msgid " - Delay 12 seconds"
 #~ msgstr " - Ritardo 12 secondi"
 
-#~ msgctxt "#32011"
+#~ msgctxt "#31611"
 #~ msgid "Plays automatically songs belonging to the current artist or album when browsing through music views"
 #~ msgstr "Riproduce automaticamente i brani appartenenti all'attuale artista o album durante la navigazione tra le visualizzazioni musica"
 
-#~ msgctxt "#32012"
+#~ msgctxt "#31612"
 #~ msgid "Set path to user's home music folder"
 #~ msgstr "Imposta il percorso della cartella schermata principale musica dell'utente"
 
-#~ msgctxt "#32013"
+#~ msgctxt "#31613"
 #~ msgid "Clear user's path (back to default)"
 #~ msgstr "Pulisci percorso utente (torna all'impostazione predefinita)"
 
-#~ msgctxt "#32014"
+#~ msgctxt "#31614"
 #~ msgid "Play melodies while in Home Screen"
 #~ msgstr "Riproduci melodie mentre sei nella schermata principale"
 
-#~ msgctxt "#32016"
+#~ msgctxt "#31616"
 #~ msgid "TheMovieDb Helper provides data to display online ratings for movies and TV shows"
 #~ msgstr "L'assistente TheMovieDb fornisce dati per visualizzare le valutazioni online per film e serie TV"
 
-#~ msgctxt "#32018"
+#~ msgctxt "#31618"
 #~ msgid "You may have to restart Kodi. TMDb and Trakt should work out of the box. Metacritic and Rottentomatoes ratings require an OMDb API key. Get an OMDb API Key at http://www.omdbapi.com/apikey.aspx then input the OMDb API Key into the TheMovieDb Helper settings."
 #~ msgstr "Potrebbe essere necessario riavviare Kodi. TMDb e Trakt dovrebbero funzionare immediatamente. Le classificazioni Metacritic e Rottentomatoes richiedono una chiave API OMDb. Ottieni una chiave API OMDb su http://www.omdbapi.com/apikey.aspx, quindi inserisci la chiave API OMDb nelle impostazioni dell'assistente di TheMovieDb."
 
-#~ msgctxt "#32020"
+#~ msgctxt "#31620"
 #~ msgid "Display coloured icons"
 #~ msgstr "Visualizza icone colorate"
 
-#~ msgctxt "#32022"
+#~ msgctxt "#31622"
 #~ msgid "Show the additional features that the user put in the movie (or TV show) 'extras' folder. Don't forget to adapt your advancedsetting.xml file accordingly."
 #~ msgstr "Mostra le funzionalità aggiuntive che l'utente ha inserito nella cartella \"extra\" del film (o della serie TV). Non dimenticare di adattare di conseguenza il tuo file advancedsetting.xml."
 
-#~ msgctxt "#32024"
+#~ msgctxt "#31624"
 #~ msgid "Enable shifting colours in home screen"
 #~ msgstr "Abilita spostamento colori nella schermata principale"
 
-#~ msgctxt "#32025"
+#~ msgctxt "#31625"
 #~ msgid "Enable shifting colours in home screen menu and in the default background."
 #~ msgstr "Abilita spostamento colori nel menu della schermata principale e sullo sfondo predefinito."
 
-#~ msgctxt "#32035"
+#~ msgctxt "#31635"
 #~ msgid "Show the additional features that the user put in the music album 'extras' folder. Don't forget to adapt your advancedsetting.xml file accordingly."
 #~ msgstr "Mostra le funzionalità aggiuntive che l'utente ha inserito nella cartella \"extra\" dell'album musicale. Non dimenticare di adattare di conseguenza il tuo file advancedsetting.xml."
 
-#~ msgctxt "#32036"
+#~ msgctxt "#31636"
 #~ msgid "When browsing movies (and TV shows), plays automatically the file 'theme.mp3' if it exists in the movie folder."
 #~ msgstr "Durante la navigazione tra film (e serie TV), riproduce automaticamente il file 'theme.mp3' se esiste nella cartella del film."
 
-#~ msgctxt "#32039"
+#~ msgctxt "#31639"
 #~ msgid "Shows all the extra posters (poster1.jpg, poster2.jpg, poster3.jpg...) in movies and TV shows views."
 #~ msgstr "Mostra tutti i poster extra (poster1.jpg, poster2.jpg, poster3.jpg...) nelle visualizzazioni di film e serie TV."
 
-#~ msgctxt "#32042"
+#~ msgctxt "#31642"
 #~ msgid "Hide watched icon in video views"
 #~ msgstr "Nascondi l'icona guardato nelle visualizzazioni video"
 
-#~ msgctxt "#32040"
+#~ msgctxt "#31640"
 #~ msgid "Thanks for using Aeon Tajo, I really hope you enjoy it! Creating and maintaining a skin for Kodi is quite hard and requires hundreds of hours of work (Aeon Tajo has over 60,000 lines of code and hundreds of images). Only a few can devote so much time; despite their earnest efforts, “real life”, that is, their family and their job, usually gets in their way. That is why many developers fail to finish their skins or can’t keep them up to date, so they stop working on the newest Kodi versions.[CR][CR]I think it would be a pity if Aeon Tajo disappeared too. If you want to help avoid it and let this skin keep improving, and if you would also like to enjoy some extra options, visit [B][COLOR=themecolor]patreon.com[/B][/COLOR] and search for the creator [COLOR=themecolor][B]Aeon Tajo[/B][/COLOR], or go to [COLOR=themecolor][B]patreon.com/aeontajo[/B][/COLOR] to get more information. Thank you very much![CR][CR]Manuel"
 #~ msgstr "Grazie per aver utilizzato Aeon Tajo, spero davvero che ti piaccia! Creare e mantenere una skin per Kodi è piuttosto difficile e richiede centinaia di ore di lavoro (Aeon Tajo ha oltre 60.000 righe di codice e centinaia di immagini). Solo pochi possono dedicare così tanto tempo; nonostante i loro seri sforzi, la \"vita reale\", cioè la loro famiglia e il loro lavoro, di solito si intromette. Ecco perché molti sviluppatori non riescono a finire le loro skin o non riescono a tenerle aggiornate, quindi smettono di lavorare sulle versioni più recenti di Kodi.[CR][CR]Penso che sarebbe un peccato se anche Aeon Tajo scomparisse. Se vuoi aiutare a evitarlo e lasciare che questa skin continui a migliorare, e se desideri anche goderti alcune opzioni extra, visita [B][COLOR=themecolor]patreon.com[/B][/COLOR] e cerca il creator [COLOR=themecolor][B]Aeon Tajo[/B][/COLOR], oppure vai su [COLOR=themecolor][B]patreon.com/aeontajo[/B][/COLOR] per avere maggiori informazioni. Grazie mille![CR][CR]Manuel"
 
@@ -2252,6 +2252,6 @@ msgstr ""
 #~ msgid "More tv shows featuring"
 #~ msgstr "Altri programmi TV in primo piano"
 
-#~ msgctxt "#32000"
+#~ msgctxt "#31600"
 #~ msgid "Displays a fullscreen slideshow of movies, tvshows or artists' fanarts (depending on the section the user is browsing) when 2 minutes go by in idle state inside a media view"
 #~ msgstr "Mostra una presentazione a schermo intero di film, programmi TV o fanart di artisti (a seconda della sezione che l'utente sta navigando) quando passano 2 minuti in stato di inattività all'interno di una visualizzazione di media"
